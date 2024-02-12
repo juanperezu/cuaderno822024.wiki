@@ -3,5 +3,9 @@ Mi equipo de trabajo:
 
 
 Sara Pérez
-Caterine quintero 
+
+Caterine quintero
+
 Ana Sofia Yepes
+
+Propuesta #1:
